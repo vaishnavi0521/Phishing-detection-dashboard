@@ -11,3 +11,6 @@ A lightweight Flask and Python web application that detects phishing attempts in
 ```bash
 pip install -r requirements.txt
 python app.py
+```
+## Screenshots
+<img width="1920" height="1080" alt="Screenshot 2026-12-25 190835" src="https://github.com/user-attachments/assets/cc0a6c9d-2b20-46c7-8c1d-272333720f31" />
